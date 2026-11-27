@@ -17,6 +17,8 @@ An entry for the make.fun bounty **"Sum up 26 November's world news in one image
 - **Ukraine hits a Russian air base; Kyiv struck in return** — Ukraine said it destroyed five aircraft at the Savasleyka air base while Kyiv also came under ballistic missile attack.
 - **First Pakistani astronaut aboard China's station** — Muhammad Zeeshan Ali arrived at the Tiangong station aboard Shenzhou 24, the first foreign national to board Tiangong.
 
+The globe at the centre carries the day's date, and the panels are arranged roughly by region, so each story sits near the part of the world it belongs to.
+
 The stories were selected from several independent reports of the day, among them the One Turn daily digest for 26 November 2026 and the Japan Times news coverage of the same day.
 
 ## Running the entry
